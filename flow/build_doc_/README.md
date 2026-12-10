@@ -3,31 +3,31 @@
 <!-- issues -->
 ## Issues
 
-Over 3,804 files (written by `docflow export`).
+Over 4,161 files (written by `docflow export`).
 
 | Step | Issue | Severity | Files | Share | Count |
 |---|---|---|--:|--:|--:|
-| text | `core:text_left` | info | 634 | 16.7% | 2,017 |
+| text | `core:text_left` | info | 662 | 15.9% | 2,052 |
 | text | `unipdf:unconverted_char` | warning | 16 | 0.4% | 473 |
-| text | `core:text_broken_reph` | warning | 57 | 1.5% | 144 |
-| text | `core:text_by_ocr` | info | 42 | 1.1% | 104 |
-| text | `unipdf:no_converter` | warning | 30 | 0.8% | 45 |
-| text | `core:text_unread` | warning | 10 | 0.3% | 12 |
-| text_check | `core:text_suspect` | info | 346 | 9.1% | 456 |
-| text_check | `core:text_suspect` | warning | 139 | 3.7% | 336 |
-| table_check | `core:table_total` | warning | 538 | 14.1% | 1,040 |
-| table_check | `core:cell_spill` | warning | 93 | 2.4% | 527 |
-| table_check | `core:table_column_empty` | info | 107 | 2.8% | 431 |
-| table_check | `core:table_rows_missing` | warning | 152 | 4.0% | 170 |
-| role_check | `core:role_missing` | warning | 707 | 18.6% | 1,405 |
-| role_check | `core:section_inferred` | info | 555 | 14.6% | 748 |
-| role_check | `core:running_header` | warning | 78 | 2.1% | 197 |
-| role_check | `core:marker_sequence` | warning | 129 | 3.4% | 138 |
-| role_check | `core:section_missing` | warning | 92 | 2.4% | 98 |
-| role_check | `core:value_missing` | warning | 82 | 2.2% | 82 |
-| role_check | `core:date_order` | warning | 28 | 0.7% | 28 |
+| text | `core:text_broken_reph` | warning | 58 | 1.4% | 147 |
+| text | `core:text_by_ocr` | info | 46 | 1.1% | 108 |
+| text | `unipdf:no_converter` | warning | 36 | 0.9% | 54 |
+| text | `core:text_unread` | warning | 10 | 0.2% | 12 |
+| text_check | `core:text_suspect` | info | 388 | 9.3% | 501 |
+| text_check | `core:text_suspect` | warning | 151 | 3.6% | 361 |
+| table_check | `core:table_total` | warning | 548 | 13.2% | 1,052 |
+| table_check | `core:cell_spill` | warning | 113 | 2.7% | 568 |
+| table_check | `core:table_column_empty` | info | 112 | 2.7% | 454 |
+| table_check | `core:table_rows_missing` | warning | 164 | 3.9% | 189 |
+| role_check | `core:role_missing` | warning | 722 | 17.4% | 1,433 |
+| role_check | `core:section_inferred` | info | 574 | 13.8% | 769 |
+| role_check | `core:running_header` | warning | 92 | 2.2% | 247 |
+| role_check | `core:marker_sequence` | warning | 141 | 3.4% | 150 |
+| role_check | `core:section_missing` | warning | 92 | 2.2% | 98 |
+| role_check | `core:value_missing` | warning | 83 | 2.0% | 83 |
+| role_check | `core:date_order` | warning | 29 | 0.7% | 29 |
 | role_check | `core:page_number` | warning | 13 | 0.3% | 25 |
-| block_check | `core:block_unfinished` | info | 1,121 | 29.5% | 4,857 |
-| block_check | `core:table_review` | info | 422 | 11.1% | 691 |
-| block_check | `core:lines_run_together` | info | 137 | 3.6% | 181 |
+| block_check | `core:block_unfinished` | info | 1,182 | 28.4% | 4,970 |
+| block_check | `core:table_review` | info | 447 | 10.7% | 719 |
+| block_check | `core:lines_run_together` | info | 143 | 3.4% | 187 |
 <!-- /issues -->
