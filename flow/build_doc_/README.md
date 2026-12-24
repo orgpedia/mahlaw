@@ -3,7 +3,7 @@
 <!-- issues -->
 ## Issues
 
-Over 4,187 files (written by `docflow export`).
+Over 4,190 files (written by `docflow export`).
 
 | Step | Issue | Severity | Files | Share | Count |
 |---|---|---|--:|--:|--:|
@@ -18,7 +18,7 @@ Over 4,187 files (written by `docflow export`).
 | ink | `core:page_unread` | warning | 10 | 0.2% | 10 |
 | table_check | `core:table_total` | warning | 550 | 13.1% | 1,055 |
 | table_check | `core:cell_spill` | warning | 113 | 2.7% | 568 |
-| table_check | `core:table_column_empty` | info | 113 | 2.7% | 458 |
+| table_check | `core:table_column_empty` | info | 114 | 2.7% | 463 |
 | table_check | `core:table_rows_missing` | warning | 166 | 4.0% | 191 |
 | role_check | `core:role_missing` | warning | 723 | 17.3% | 1,398 |
 | role_check | `core:section_inferred` | info | 506 | 12.1% | 708 |
@@ -29,9 +29,9 @@ Over 4,187 files (written by `docflow export`).
 | role_check | `core:date_order` | warning | 46 | 1.1% | 46 |
 | role_check | `core:page_number` | warning | 17 | 0.4% | 34 |
 | block_check | `core:block_unfinished` | info | 1,170 | 27.9% | 4,720 |
-| block_check | `core:table_review` | info | 445 | 10.6% | 715 |
+| block_check | `core:table_review` | info | 446 | 10.6% | 716 |
 | block_check | `core:lines_run_together` | info | 126 | 3.0% | 163 |
-| main_text | `core:split_disagrees` | info | 400 | 9.6% | 400 |
+| main_text | `core:split_disagrees` | info | 400 | 9.5% | 400 |
 | personal | `core:personal_review` | warning | 29 | 0.7% | 29 |
 | text_grade | `core:text_garbled` | warning | 48 | 1.1% | 93 |
 <!-- /issues -->
